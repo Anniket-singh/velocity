@@ -1,0 +1,27 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Development caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Private runtime data
+captures/
+recordings/
+logs/
+benchmarks/results/
+
+# IDE and OS
+.vscode/
+Thumbs.db
