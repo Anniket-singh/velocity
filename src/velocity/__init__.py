@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from velocity!")
+"""Velocity real-time multimodal desktop agent."""
